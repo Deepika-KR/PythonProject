@@ -4,17 +4,18 @@
     <option name="autoReloadType" value="SELECTIVE" />
   </component>
   <component name="ChangeListManager">
-    <list default="true" id="13063a63-7c26-446b-8e80-ea8ca61b06e8" name="Changes" comment="">
-      <change afterPath="$PROJECT_DIR$/.idea/PythonProject.iml" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/.idea/inspectionProfiles/profiles_settings.xml" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/.idea/modules.xml" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/.idea/vcs.xml" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/.idea/workspace.xml" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/keywords.py" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/literals.py" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/main.py" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/variables.py" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/welcome.py" afterDir="false" />
+    <list default="true" id="13063a63-7c26-446b-8e80-ea8ca61b06e8" name="Changes" comment="new">
+      <change afterPath="$PROJECT_DIR$/Atm_demo.py" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/arg.py" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/for_loop.py" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/if_demo.py" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/jump_stmt.py" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/operators_ex.py" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/read_input.py" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/typecast.py" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/while_loop.py" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/.idea/workspace.xml" beforeDir="false" afterPath="$PROJECT_DIR$/.idea/workspace.xml" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/variables.py" beforeDir="false" afterPath="$PROJECT_DIR$/variables.py" afterDir="false" />
     </list>
     <option name="SHOW_DIALOG" value="false" />
     <option name="HIGHLIGHT_CONFLICTS" value="true" />
@@ -31,10 +32,22 @@
   <component name="Git.Settings">
     <option name="RECENT_GIT_ROOT_PATH" value="$PROJECT_DIR$" />
   </component>
-  <component name="ProjectColorInfo"><![CDATA[{
-  "customColor": "",
-  "associatedIndex": 1
-}]]></component>
+  <component name="GitHubPullRequestSearchHistory">{
+  &quot;lastFilter&quot;: {
+    &quot;state&quot;: &quot;OPEN&quot;,
+    &quot;assignee&quot;: &quot;Deepika-KR&quot;
+  }
+}</component>
+  <component name="GithubPullRequestsUISettings">{
+  &quot;selectedUrlAndAccountId&quot;: {
+    &quot;url&quot;: &quot;https://github.com/Deepika-KR/PythonProject.git&quot;,
+    &quot;accountId&quot;: &quot;9db1cb99-7563-43e9-b790-d9a9213b56ca&quot;
+  }
+}</component>
+  <component name="ProjectColorInfo">{
+  &quot;customColor&quot;: &quot;&quot;,
+  &quot;associatedIndex&quot;: 1
+}</component>
   <component name="ProjectId" id="3FUouNyZ0dLjtMbOEluYx8C0VHZ" />
   <component name="ProjectLevelVcsManager">
     <ConfirmationsSetting value="2" id="Add" />
@@ -46,11 +59,22 @@
   <component name="PropertiesComponent"><![CDATA[{
   "keyToString": {
     "ModuleVcsDetector.initialDetectionPerformed": "true",
+    "Python.Atm_demo.executor": "Run",
+    "Python.arg.executor": "Run",
+    "Python.for_loop.executor": "Run",
+    "Python.if_demo.executor": "Run",
+    "Python.jump_stmt.executor": "Run",
     "Python.keywords.demo.executor": "Run",
+    "Python.keywords.executor": "Run",
     "Python.literals.executor": "Run",
     "Python.main.executor": "Run",
+    "Python.operators_ex.executor": "Run",
+    "Python.read_input.executor": "Run",
+    "Python.typecast.executor": "Run",
+    "Python.userinput.executor": "Run",
     "Python.variables.executor": "Run",
     "Python.welcome.executor": "Run",
+    "Python.while_loop.executor": "Run",
     "RunOnceActivity.ShowReadmeOnStart": "true",
     "RunOnceActivity.git.unshallow": "true",
     "git-widget-placeholder": "master"
@@ -71,7 +95,20 @@
       <option name="presentableId" value="Default" />
       <updated>1782139231984</updated>
     </task>
+    <task id="LOCAL-00001" summary="new">
+      <option name="closed" value="true" />
+      <created>1782144450333</created>
+      <option name="number" value="00001" />
+      <option name="presentableId" value="LOCAL-00001" />
+      <option name="project" value="LOCAL" />
+      <updated>1782144450333</updated>
+    </task>
+    <option name="localTasksCounter" value="2" />
     <servers />
+  </component>
+  <component name="VcsManagerConfiguration">
+    <MESSAGE value="new" />
+    <option name="LAST_COMMIT_MESSAGE" value="new" />
   </component>
   <component name="XDebuggerManager">
     <breakpoint-manager>
