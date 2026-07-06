@@ -1,5 +1,3 @@
-from statistics import covariance
-
 numbers = ()
 print(numbers)
 
@@ -17,6 +15,9 @@ print(courses.index("Python"))
 # Tuple packing
 student = "Deepika" , "Female", 5757575
 print(student)
+
+a = ["a", "b", "c"]
+print(a)
 
 # Tuple unpacking
 student = ("Deepika" , "Female", 5757575)
