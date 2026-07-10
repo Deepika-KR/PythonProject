@@ -5,15 +5,9 @@
   </component>
   <component name="ChangeListManager">
     <list default="true" id="13063a63-7c26-446b-8e80-ea8ca61b06e8" name="Changes" comment="Code update">
-      <change afterPath="$PROJECT_DIR$/String programs/Anagram.py" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/String programs/Non-Repeated Character.py" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/String programs/Reverse_string.py" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/String programs/count_vowel_consonants.py" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/String programs/most repeated character.py" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/String programs/occurence_character.py" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/String programs/palindrome.py" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/String programs/remove duplicate character in string.py" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/String programs/reverse_eachword.py" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/function_variables.py" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/functions_demo.py" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/nested_function.py" afterDir="false" />
       <change beforePath="$PROJECT_DIR$/.idea/workspace.xml" beforeDir="false" afterPath="$PROJECT_DIR$/.idea/workspace.xml" afterDir="false" />
     </list>
     <option name="SHOW_DIALOG" value="false" />
@@ -69,6 +63,8 @@
     "Python.assignment3.executor": "Run",
     "Python.count_vowel_consonants.executor": "Run",
     "Python.for_loop.executor": "Run",
+    "Python.function_variables.executor": "Run",
+    "Python.functions_demo.executor": "Run",
     "Python.if_demo.executor": "Run",
     "Python.jump_stmt.executor": "Run",
     "Python.keywords.demo.executor": "Run",
@@ -77,6 +73,7 @@
     "Python.literals.executor": "Run",
     "Python.main.executor": "Run",
     "Python.most repeated character.executor": "Run",
+    "Python.nested_function.executor": "Run",
     "Python.occurence_character.executor": "Run",
     "Python.operators_ex.executor": "Run",
     "Python.palindrome.executor": "Run",
@@ -165,7 +162,15 @@
       <option name="project" value="LOCAL" />
       <updated>1783440902485</updated>
     </task>
-    <option name="localTasksCounter" value="7" />
+    <task id="LOCAL-00007" summary="Code update">
+      <option name="closed" value="true" />
+      <created>1783690162370</created>
+      <option name="number" value="00007" />
+      <option name="presentableId" value="LOCAL-00007" />
+      <option name="project" value="LOCAL" />
+      <updated>1783690162370</updated>
+    </task>
+    <option name="localTasksCounter" value="8" />
     <servers />
   </component>
   <component name="VcsManagerConfiguration">
