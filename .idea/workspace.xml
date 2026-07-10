@@ -5,7 +5,15 @@
   </component>
   <component name="ChangeListManager">
     <list default="true" id="13063a63-7c26-446b-8e80-ea8ca61b06e8" name="Changes" comment="Code update">
-      <change afterPath="$PROJECT_DIR$/string_demo.py" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/String programs/Anagram.py" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/String programs/Non-Repeated Character.py" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/String programs/Reverse_string.py" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/String programs/count_vowel_consonants.py" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/String programs/most repeated character.py" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/String programs/occurence_character.py" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/String programs/palindrome.py" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/String programs/remove duplicate character in string.py" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/String programs/reverse_eachword.py" afterDir="false" />
       <change beforePath="$PROJECT_DIR$/.idea/workspace.xml" beforeDir="false" afterPath="$PROJECT_DIR$/.idea/workspace.xml" afterDir="false" />
     </list>
     <option name="SHOW_DIALOG" value="false" />
@@ -50,12 +58,16 @@
   <component name="PropertiesComponent"><![CDATA[{
   "keyToString": {
     "ModuleVcsDetector.initialDetectionPerformed": "true",
+    "Python.Anagram.executor": "Run",
     "Python.Atm_demo.executor": "Run",
     "Python.Dictionary_Demo.executor": "Run",
+    "Python.Non-Repeated Character.executor": "Run",
+    "Python.Reverse_string.executor": "Run",
     "Python.arg.executor": "Run",
     "Python.assignment1.executor": "Run",
     "Python.assignment2.executor": "Run",
     "Python.assignment3.executor": "Run",
+    "Python.count_vowel_consonants.executor": "Run",
     "Python.for_loop.executor": "Run",
     "Python.if_demo.executor": "Run",
     "Python.jump_stmt.executor": "Run",
@@ -64,8 +76,13 @@
     "Python.list_demo.executor": "Run",
     "Python.literals.executor": "Run",
     "Python.main.executor": "Run",
+    "Python.most repeated character.executor": "Run",
+    "Python.occurence_character.executor": "Run",
     "Python.operators_ex.executor": "Run",
+    "Python.palindrome.executor": "Run",
     "Python.read_input.executor": "Run",
+    "Python.remove duplicate character in string.executor": "Run",
+    "Python.reverse_eachword.executor": "Run",
     "Python.set_demo.executor": "Run",
     "Python.string_demo.executor": "Run",
     "Python.tuple-demo.executor": "Run",
@@ -80,6 +97,11 @@
     "git-widget-placeholder": "master"
   }
 }]]></component>
+  <component name="RecentsManager">
+    <key name="MoveFile.RECENT_KEYS">
+      <recent name="C:\Users\Deepika\PycharmProjects\PythonProject\String programs" />
+    </key>
+  </component>
   <component name="SharedIndexes">
     <attachedChunks>
       <set>
@@ -135,7 +157,15 @@
       <option name="project" value="LOCAL" />
       <updated>1783354276324</updated>
     </task>
-    <option name="localTasksCounter" value="6" />
+    <task id="LOCAL-00006" summary="Code update">
+      <option name="closed" value="true" />
+      <created>1783440902485</created>
+      <option name="number" value="00006" />
+      <option name="presentableId" value="LOCAL-00006" />
+      <option name="project" value="LOCAL" />
+      <updated>1783440902485</updated>
+    </task>
+    <option name="localTasksCounter" value="7" />
     <servers />
   </component>
   <component name="VcsManagerConfiguration">
