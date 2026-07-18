@@ -5,10 +5,14 @@
   </component>
   <component name="ChangeListManager">
     <list default="true" id="13063a63-7c26-446b-8e80-ea8ca61b06e8" name="Changes" comment="Code update">
-      <change afterPath="$PROJECT_DIR$/function_variables.py" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/functions_demo.py" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/nested_function.py" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/calculator.py" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/calculator1.py" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/external_modules.py" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/modules_demo.py" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/requirements.txt" afterDir="false" />
       <change beforePath="$PROJECT_DIR$/.idea/workspace.xml" beforeDir="false" afterPath="$PROJECT_DIR$/.idea/workspace.xml" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/function_variables.py" beforeDir="false" afterPath="$PROJECT_DIR$/function_variables.py" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/nested_function.py" beforeDir="false" afterPath="$PROJECT_DIR$/nested_function.py" afterDir="false" />
     </list>
     <option name="SHOW_DIALOG" value="false" />
     <option name="HIGHLIGHT_CONFLICTS" value="true" />
@@ -61,7 +65,9 @@
     "Python.assignment1.executor": "Run",
     "Python.assignment2.executor": "Run",
     "Python.assignment3.executor": "Run",
+    "Python.calculator1.executor": "Run",
     "Python.count_vowel_consonants.executor": "Run",
+    "Python.external_modules.executor": "Run",
     "Python.for_loop.executor": "Run",
     "Python.function_variables.executor": "Run",
     "Python.functions_demo.executor": "Run",
@@ -72,6 +78,7 @@
     "Python.list_demo.executor": "Run",
     "Python.literals.executor": "Run",
     "Python.main.executor": "Run",
+    "Python.modules_demo.executor": "Run",
     "Python.most repeated character.executor": "Run",
     "Python.nested_function.executor": "Run",
     "Python.occurence_character.executor": "Run",
@@ -170,7 +177,15 @@
       <option name="project" value="LOCAL" />
       <updated>1783690162370</updated>
     </task>
-    <option name="localTasksCounter" value="8" />
+    <task id="LOCAL-00008" summary="Code update">
+      <option name="closed" value="true" />
+      <created>1783697123197</created>
+      <option name="number" value="00008" />
+      <option name="presentableId" value="LOCAL-00008" />
+      <option name="project" value="LOCAL" />
+      <updated>1783697123197</updated>
+    </task>
+    <option name="localTasksCounter" value="9" />
     <servers />
   </component>
   <component name="VcsManagerConfiguration">
