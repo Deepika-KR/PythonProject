@@ -5,14 +5,9 @@
   </component>
   <component name="ChangeListManager">
     <list default="true" id="13063a63-7c26-446b-8e80-ea8ca61b06e8" name="Changes" comment="Code update">
-      <change afterPath="$PROJECT_DIR$/calculator.py" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/calculator1.py" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/external_modules.py" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/modules_demo.py" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/requirements.txt" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/class_demo.py" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/constutor.py" afterDir="false" />
       <change beforePath="$PROJECT_DIR$/.idea/workspace.xml" beforeDir="false" afterPath="$PROJECT_DIR$/.idea/workspace.xml" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/function_variables.py" beforeDir="false" afterPath="$PROJECT_DIR$/function_variables.py" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/nested_function.py" beforeDir="false" afterPath="$PROJECT_DIR$/nested_function.py" afterDir="false" />
     </list>
     <option name="SHOW_DIALOG" value="false" />
     <option name="HIGHLIGHT_CONFLICTS" value="true" />
@@ -66,6 +61,9 @@
     "Python.assignment2.executor": "Run",
     "Python.assignment3.executor": "Run",
     "Python.calculator1.executor": "Run",
+    "Python.class_demo.executor": "Run",
+    "Python.constructor.executor": "Run",
+    "Python.constutor.executor": "Run",
     "Python.count_vowel_consonants.executor": "Run",
     "Python.external_modules.executor": "Run",
     "Python.for_loop.executor": "Run",
@@ -105,6 +103,36 @@
     <key name="MoveFile.RECENT_KEYS">
       <recent name="C:\Users\Deepika\PycharmProjects\PythonProject\String programs" />
     </key>
+  </component>
+  <component name="RunManager">
+    <configuration name="constutor" type="PythonConfigurationType" factoryName="Python" temporary="true" nameIsGenerated="true">
+      <module name="PythonProject" />
+      <option name="ENV_FILES" value="" />
+      <option name="INTERPRETER_OPTIONS" value="" />
+      <option name="PARENT_ENVS" value="true" />
+      <envs>
+        <env name="PYTHONUNBUFFERED" value="1" />
+      </envs>
+      <option name="SDK_HOME" value="" />
+      <option name="WORKING_DIRECTORY" value="$PROJECT_DIR$" />
+      <option name="IS_MODULE_SDK" value="true" />
+      <option name="ADD_CONTENT_ROOTS" value="true" />
+      <option name="ADD_SOURCE_ROOTS" value="true" />
+      <option name="RUN_TOOL" value="" />
+      <option name="SCRIPT_NAME" value="$PROJECT_DIR$/constutor.py" />
+      <option name="PARAMETERS" value="" />
+      <option name="SHOW_COMMAND_LINE" value="false" />
+      <option name="EMULATE_TERMINAL" value="false" />
+      <option name="MODULE_MODE" value="false" />
+      <option name="REDIRECT_INPUT" value="false" />
+      <option name="INPUT_FILE" value="" />
+      <method v="2" />
+    </configuration>
+    <recent_temporary>
+      <list>
+        <item itemvalue="Python.constutor" />
+      </list>
+    </recent_temporary>
   </component>
   <component name="SharedIndexes">
     <attachedChunks>
@@ -185,7 +213,15 @@
       <option name="project" value="LOCAL" />
       <updated>1783697123197</updated>
     </task>
-    <option name="localTasksCounter" value="9" />
+    <task id="LOCAL-00009" summary="Code update">
+      <option name="closed" value="true" />
+      <created>1784346358992</created>
+      <option name="number" value="00009" />
+      <option name="presentableId" value="LOCAL-00009" />
+      <option name="project" value="LOCAL" />
+      <updated>1784346358992</updated>
+    </task>
+    <option name="localTasksCounter" value="10" />
     <servers />
   </component>
   <component name="VcsManagerConfiguration">
