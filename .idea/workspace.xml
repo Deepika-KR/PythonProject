@@ -5,8 +5,17 @@
   </component>
   <component name="ChangeListManager">
     <list default="true" id="13063a63-7c26-446b-8e80-ea8ca61b06e8" name="Changes" comment="Code update">
-      <change afterPath="$PROJECT_DIR$/class_demo.py" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/constutor.py" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/Encapsulation.py" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/Hierarchical_inheritance.py" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/Hybrid_inheritance.py" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/Inheritance.py" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/Method_Overriding.py" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/Multilevel_inheritance.py" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/cls_variable.py" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/instance_methods.py" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/instance_variable.py" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/method_static.py" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/multiple_inheritance.py" afterDir="false" />
       <change beforePath="$PROJECT_DIR$/.idea/workspace.xml" beforeDir="false" afterPath="$PROJECT_DIR$/.idea/workspace.xml" afterDir="false" />
     </list>
     <option name="SHOW_DIALOG" value="false" />
@@ -54,6 +63,12 @@
     "Python.Anagram.executor": "Run",
     "Python.Atm_demo.executor": "Run",
     "Python.Dictionary_Demo.executor": "Run",
+    "Python.Encapsulation.executor": "Run",
+    "Python.Hierarchical_inheritance.executor": "Run",
+    "Python.Hybrid_inheritance.executor": "Run",
+    "Python.Inheritance.executor": "Run",
+    "Python.Method_Overriding.executor": "Run",
+    "Python.Multilevel_inheritance.executor": "Run",
     "Python.Non-Repeated Character.executor": "Run",
     "Python.Reverse_string.executor": "Run",
     "Python.arg.executor": "Run",
@@ -62,6 +77,7 @@
     "Python.assignment3.executor": "Run",
     "Python.calculator1.executor": "Run",
     "Python.class_demo.executor": "Run",
+    "Python.cls_variable.executor": "Run",
     "Python.constructor.executor": "Run",
     "Python.constutor.executor": "Run",
     "Python.count_vowel_consonants.executor": "Run",
@@ -70,6 +86,8 @@
     "Python.function_variables.executor": "Run",
     "Python.functions_demo.executor": "Run",
     "Python.if_demo.executor": "Run",
+    "Python.instance_methods.executor": "Run",
+    "Python.instance_variable.executor": "Run",
     "Python.jump_stmt.executor": "Run",
     "Python.keywords.demo.executor": "Run",
     "Python.keywords.executor": "Run",
@@ -78,6 +96,7 @@
     "Python.main.executor": "Run",
     "Python.modules_demo.executor": "Run",
     "Python.most repeated character.executor": "Run",
+    "Python.multiple_inheritance.executor": "Run",
     "Python.nested_function.executor": "Run",
     "Python.occurence_character.executor": "Run",
     "Python.operators_ex.executor": "Run",
@@ -221,7 +240,15 @@
       <option name="project" value="LOCAL" />
       <updated>1784346358992</updated>
     </task>
-    <option name="localTasksCounter" value="10" />
+    <task id="LOCAL-00010" summary="Code update">
+      <option name="closed" value="true" />
+      <created>1784601306701</created>
+      <option name="number" value="00010" />
+      <option name="presentableId" value="LOCAL-00010" />
+      <option name="project" value="LOCAL" />
+      <updated>1784601306701</updated>
+    </task>
+    <option name="localTasksCounter" value="11" />
     <servers />
   </component>
   <component name="VcsManagerConfiguration">
