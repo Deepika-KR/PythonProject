@@ -4,6 +4,7 @@ class Parent:
 
 class Child(Parent):
     def display(self):
+        super().display()     # Super is used to access parent class properties or methods
         print("Child display method")
 
 obj = Child()
