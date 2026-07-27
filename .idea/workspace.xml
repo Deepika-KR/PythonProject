@@ -5,13 +5,9 @@
   </component>
   <component name="ChangeListManager">
     <list default="true" id="13063a63-7c26-446b-8e80-ea8ca61b06e8" name="Changes" comment="Code update">
-      <change afterPath="$PROJECT_DIR$/Abstraction.py" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/Method_Overloading.py" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/Polymorphism.py" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/polymorphism_makepayment_Demo.py" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/super_function_demo.py" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/Ex-handling.py" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/try_except_handling.py" afterDir="false" />
       <change beforePath="$PROJECT_DIR$/.idea/workspace.xml" beforeDir="false" afterPath="$PROJECT_DIR$/.idea/workspace.xml" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/Method_Overriding.py" beforeDir="false" afterPath="$PROJECT_DIR$/Method_Overriding.py" afterDir="false" />
     </list>
     <option name="SHOW_DIALOG" value="false" />
     <option name="HIGHLIGHT_CONFLICTS" value="true" />
@@ -60,6 +56,7 @@
     "Python.Atm_demo.executor": "Run",
     "Python.Dictionary_Demo.executor": "Run",
     "Python.Encapsulation.executor": "Run",
+    "Python.Ex-handling.executor": "Run",
     "Python.Hierarchical_inheritance.executor": "Run",
     "Python.Hybrid_inheritance.executor": "Run",
     "Python.Inheritance.executor": "Run",
@@ -106,6 +103,7 @@
     "Python.set_demo.executor": "Run",
     "Python.string_demo.executor": "Run",
     "Python.super_function_demo.executor": "Run",
+    "Python.try_except_handling.executor": "Run",
     "Python.tuple-demo.executor": "Run",
     "Python.typecast.executor": "Run",
     "Python.userinput.executor": "Run",
@@ -256,7 +254,15 @@
       <option name="project" value="LOCAL" />
       <updated>1784917937351</updated>
     </task>
-    <option name="localTasksCounter" value="12" />
+    <task id="LOCAL-00012" summary="Code update">
+      <option name="closed" value="true" />
+      <created>1785122539933</created>
+      <option name="number" value="00012" />
+      <option name="presentableId" value="LOCAL-00012" />
+      <option name="project" value="LOCAL" />
+      <updated>1785122539933</updated>
+    </task>
+    <option name="localTasksCounter" value="13" />
     <servers />
   </component>
   <component name="VcsManagerConfiguration">
