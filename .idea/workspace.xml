@@ -5,8 +5,9 @@
   </component>
   <component name="ChangeListManager">
     <list default="true" id="13063a63-7c26-446b-8e80-ea8ca61b06e8" name="Changes" comment="Code update">
-      <change afterPath="$PROJECT_DIR$/Ex-handling.py" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/try_except_handling.py" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/File_Handling.py" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/File_Handling2.py" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/ex-handling2.py" afterDir="false" />
       <change beforePath="$PROJECT_DIR$/.idea/workspace.xml" beforeDir="false" afterPath="$PROJECT_DIR$/.idea/workspace.xml" afterDir="false" />
     </list>
     <option name="SHOW_DIALOG" value="false" />
@@ -57,6 +58,8 @@
     "Python.Dictionary_Demo.executor": "Run",
     "Python.Encapsulation.executor": "Run",
     "Python.Ex-handling.executor": "Run",
+    "Python.File_Handling.executor": "Run",
+    "Python.File_Handling2.executor": "Run",
     "Python.Hierarchical_inheritance.executor": "Run",
     "Python.Hybrid_inheritance.executor": "Run",
     "Python.Inheritance.executor": "Run",
@@ -76,6 +79,7 @@
     "Python.constructor.executor": "Run",
     "Python.constutor.executor": "Run",
     "Python.count_vowel_consonants.executor": "Run",
+    "Python.ex-handling2.executor": "Run",
     "Python.external_modules.executor": "Run",
     "Python.for_loop.executor": "Run",
     "Python.function_variables.executor": "Run",
@@ -262,7 +266,15 @@
       <option name="project" value="LOCAL" />
       <updated>1785122539933</updated>
     </task>
-    <option name="localTasksCounter" value="13" />
+    <task id="LOCAL-00013" summary="Code update">
+      <option name="closed" value="true" />
+      <created>1785164937606</created>
+      <option name="number" value="00013" />
+      <option name="presentableId" value="LOCAL-00013" />
+      <option name="project" value="LOCAL" />
+      <updated>1785164937606</updated>
+    </task>
+    <option name="localTasksCounter" value="14" />
     <servers />
   </component>
   <component name="VcsManagerConfiguration">
@@ -278,6 +290,11 @@
           <url>file://$PROJECT_DIR$/main.py</url>
           <line>8</line>
           <option name="timeStamp" value="1" />
+        </line-breakpoint>
+        <line-breakpoint enabled="true" suspend="THREAD" type="python-line">
+          <url>file://$PROJECT_DIR$/File_Handling.py</url>
+          <line>1</line>
+          <option name="timeStamp" value="2" />
         </line-breakpoint>
       </breakpoints>
     </breakpoint-manager>
