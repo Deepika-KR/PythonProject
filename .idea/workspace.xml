@@ -5,10 +5,13 @@
   </component>
   <component name="ChangeListManager">
     <list default="true" id="13063a63-7c26-446b-8e80-ea8ca61b06e8" name="Changes" comment="Code update">
-      <change afterPath="$PROJECT_DIR$/File_Handling.py" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/File_Handling2.py" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/ex-handling2.py" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/Create_DB_Table.py" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/Fetch_Specific_StudentDB.py" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/Fetch_Students_DB.py" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/Insert_Student_DB.py" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/Python_Mysql.py" afterDir="false" />
       <change beforePath="$PROJECT_DIR$/.idea/workspace.xml" beforeDir="false" afterPath="$PROJECT_DIR$/.idea/workspace.xml" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/requirements.txt" beforeDir="false" afterPath="$PROJECT_DIR$/requirements.txt" afterDir="false" />
     </list>
     <option name="SHOW_DIALOG" value="false" />
     <option name="HIGHLIGHT_CONFLICTS" value="true" />
@@ -55,19 +58,24 @@
     "Python.Abstraction.executor": "Run",
     "Python.Anagram.executor": "Run",
     "Python.Atm_demo.executor": "Run",
+    "Python.Create_DB_Table.executor": "Run",
     "Python.Dictionary_Demo.executor": "Run",
     "Python.Encapsulation.executor": "Run",
     "Python.Ex-handling.executor": "Run",
+    "Python.Fetch_Specific_StudentDB.executor": "Run",
+    "Python.Fetch_Students.executor": "Run",
     "Python.File_Handling.executor": "Run",
     "Python.File_Handling2.executor": "Run",
     "Python.Hierarchical_inheritance.executor": "Run",
     "Python.Hybrid_inheritance.executor": "Run",
     "Python.Inheritance.executor": "Run",
+    "Python.Insert_Student_DB.executor": "Run",
     "Python.Method_Overloading.executor": "Run",
     "Python.Method_Overriding.executor": "Run",
     "Python.Multilevel_inheritance.executor": "Run",
     "Python.Non-Repeated Character.executor": "Run",
     "Python.Polymorphism.executor": "Run",
+    "Python.Python_Mysql.executor": "Run",
     "Python.Reverse_string.executor": "Run",
     "Python.arg.executor": "Run",
     "Python.assignment1.executor": "Run",
@@ -274,7 +282,15 @@
       <option name="project" value="LOCAL" />
       <updated>1785164937606</updated>
     </task>
-    <option name="localTasksCounter" value="14" />
+    <task id="LOCAL-00014" summary="Code update">
+      <option name="closed" value="true" />
+      <created>1785258831243</created>
+      <option name="number" value="00014" />
+      <option name="presentableId" value="LOCAL-00014" />
+      <option name="project" value="LOCAL" />
+      <updated>1785258831243</updated>
+    </task>
+    <option name="localTasksCounter" value="15" />
     <servers />
   </component>
   <component name="VcsManagerConfiguration">
