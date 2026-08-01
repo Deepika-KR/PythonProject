@@ -5,13 +5,8 @@
   </component>
   <component name="ChangeListManager">
     <list default="true" id="13063a63-7c26-446b-8e80-ea8ca61b06e8" name="Changes" comment="Code update">
-      <change afterPath="$PROJECT_DIR$/Create_DB_Table.py" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/Fetch_Specific_StudentDB.py" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/Fetch_Students_DB.py" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/Insert_Student_DB.py" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/Python_Mysql.py" afterDir="false" />
       <change beforePath="$PROJECT_DIR$/.idea/workspace.xml" beforeDir="false" afterPath="$PROJECT_DIR$/.idea/workspace.xml" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/requirements.txt" beforeDir="false" afterPath="$PROJECT_DIR$/requirements.txt" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/Python_Mysql.py" beforeDir="false" afterPath="$PROJECT_DIR$/Python_Mysql.py" afterDir="false" />
     </list>
     <option name="SHOW_DIALOG" value="false" />
     <option name="HIGHLIGHT_CONFLICTS" value="true" />
@@ -52,82 +47,82 @@
     <option name="hideEmptyMiddlePackages" value="true" />
     <option name="showLibraryContents" value="true" />
   </component>
-  <component name="PropertiesComponent"><![CDATA[{
-  "keyToString": {
-    "ModuleVcsDetector.initialDetectionPerformed": "true",
-    "Python.Abstraction.executor": "Run",
-    "Python.Anagram.executor": "Run",
-    "Python.Atm_demo.executor": "Run",
-    "Python.Create_DB_Table.executor": "Run",
-    "Python.Dictionary_Demo.executor": "Run",
-    "Python.Encapsulation.executor": "Run",
-    "Python.Ex-handling.executor": "Run",
-    "Python.Fetch_Specific_StudentDB.executor": "Run",
-    "Python.Fetch_Students.executor": "Run",
-    "Python.File_Handling.executor": "Run",
-    "Python.File_Handling2.executor": "Run",
-    "Python.Hierarchical_inheritance.executor": "Run",
-    "Python.Hybrid_inheritance.executor": "Run",
-    "Python.Inheritance.executor": "Run",
-    "Python.Insert_Student_DB.executor": "Run",
-    "Python.Method_Overloading.executor": "Run",
-    "Python.Method_Overriding.executor": "Run",
-    "Python.Multilevel_inheritance.executor": "Run",
-    "Python.Non-Repeated Character.executor": "Run",
-    "Python.Polymorphism.executor": "Run",
-    "Python.Python_Mysql.executor": "Run",
-    "Python.Reverse_string.executor": "Run",
-    "Python.arg.executor": "Run",
-    "Python.assignment1.executor": "Run",
-    "Python.assignment2.executor": "Run",
-    "Python.assignment3.executor": "Run",
-    "Python.calculator1.executor": "Run",
-    "Python.class_demo.executor": "Run",
-    "Python.cls_variable.executor": "Run",
-    "Python.constructor.executor": "Run",
-    "Python.constutor.executor": "Run",
-    "Python.count_vowel_consonants.executor": "Run",
-    "Python.ex-handling2.executor": "Run",
-    "Python.external_modules.executor": "Run",
-    "Python.for_loop.executor": "Run",
-    "Python.function_variables.executor": "Run",
-    "Python.functions_demo.executor": "Run",
-    "Python.if_demo.executor": "Run",
-    "Python.instance_methods.executor": "Run",
-    "Python.instance_variable.executor": "Run",
-    "Python.jump_stmt.executor": "Run",
-    "Python.keywords.demo.executor": "Run",
-    "Python.keywords.executor": "Run",
-    "Python.list_demo.executor": "Run",
-    "Python.literals.executor": "Run",
-    "Python.main.executor": "Run",
-    "Python.modules_demo.executor": "Run",
-    "Python.most repeated character.executor": "Run",
-    "Python.multiple_inheritance.executor": "Run",
-    "Python.nested_function.executor": "Run",
-    "Python.occurence_character.executor": "Run",
-    "Python.operators_ex.executor": "Run",
-    "Python.palindrome.executor": "Run",
-    "Python.polymorphism_makepayment_Demo.executor": "Run",
-    "Python.read_input.executor": "Run",
-    "Python.remove duplicate character in string.executor": "Run",
-    "Python.reverse_eachword.executor": "Run",
-    "Python.set_demo.executor": "Run",
-    "Python.string_demo.executor": "Run",
-    "Python.super_function_demo.executor": "Run",
-    "Python.try_except_handling.executor": "Run",
-    "Python.tuple-demo.executor": "Run",
-    "Python.typecast.executor": "Run",
-    "Python.userinput.executor": "Run",
-    "Python.variables.executor": "Run",
-    "Python.welcome.executor": "Run",
-    "Python.while_loop.executor": "Run",
-    "RunOnceActivity.ShowReadmeOnStart": "true",
-    "RunOnceActivity.TerminalTabsStorage.copyFrom.TerminalArrangementManager.252": "true",
-    "RunOnceActivity.git.unshallow": "true",
-    "git-widget-placeholder": "master"
+  <component name="PropertiesComponent">{
+  &quot;keyToString&quot;: {
+    &quot;ModuleVcsDetector.initialDetectionPerformed&quot;: &quot;true&quot;,
+    &quot;Python.Abstraction.executor&quot;: &quot;Run&quot;,
+    &quot;Python.Anagram.executor&quot;: &quot;Run&quot;,
+    &quot;Python.Atm_demo.executor&quot;: &quot;Run&quot;,
+    &quot;Python.Create_DB_Table.executor&quot;: &quot;Run&quot;,
+    &quot;Python.Dictionary_Demo.executor&quot;: &quot;Run&quot;,
+    &quot;Python.Encapsulation.executor&quot;: &quot;Run&quot;,
+    &quot;Python.Ex-handling.executor&quot;: &quot;Run&quot;,
+    &quot;Python.Fetch_Specific_StudentDB.executor&quot;: &quot;Run&quot;,
+    &quot;Python.Fetch_Students.executor&quot;: &quot;Run&quot;,
+    &quot;Python.File_Handling.executor&quot;: &quot;Run&quot;,
+    &quot;Python.File_Handling2.executor&quot;: &quot;Run&quot;,
+    &quot;Python.Hierarchical_inheritance.executor&quot;: &quot;Run&quot;,
+    &quot;Python.Hybrid_inheritance.executor&quot;: &quot;Run&quot;,
+    &quot;Python.Inheritance.executor&quot;: &quot;Run&quot;,
+    &quot;Python.Insert_Student_DB.executor&quot;: &quot;Run&quot;,
+    &quot;Python.Method_Overloading.executor&quot;: &quot;Run&quot;,
+    &quot;Python.Method_Overriding.executor&quot;: &quot;Run&quot;,
+    &quot;Python.Multilevel_inheritance.executor&quot;: &quot;Run&quot;,
+    &quot;Python.Non-Repeated Character.executor&quot;: &quot;Run&quot;,
+    &quot;Python.Polymorphism.executor&quot;: &quot;Run&quot;,
+    &quot;Python.Python_Mysql.executor&quot;: &quot;Run&quot;,
+    &quot;Python.Reverse_string.executor&quot;: &quot;Run&quot;,
+    &quot;Python.arg.executor&quot;: &quot;Run&quot;,
+    &quot;Python.assignment1.executor&quot;: &quot;Run&quot;,
+    &quot;Python.assignment2.executor&quot;: &quot;Run&quot;,
+    &quot;Python.assignment3.executor&quot;: &quot;Run&quot;,
+    &quot;Python.calculator1.executor&quot;: &quot;Run&quot;,
+    &quot;Python.class_demo.executor&quot;: &quot;Run&quot;,
+    &quot;Python.cls_variable.executor&quot;: &quot;Run&quot;,
+    &quot;Python.constructor.executor&quot;: &quot;Run&quot;,
+    &quot;Python.constutor.executor&quot;: &quot;Run&quot;,
+    &quot;Python.count_vowel_consonants.executor&quot;: &quot;Run&quot;,
+    &quot;Python.ex-handling2.executor&quot;: &quot;Run&quot;,
+    &quot;Python.external_modules.executor&quot;: &quot;Run&quot;,
+    &quot;Python.for_loop.executor&quot;: &quot;Run&quot;,
+    &quot;Python.function_variables.executor&quot;: &quot;Run&quot;,
+    &quot;Python.functions_demo.executor&quot;: &quot;Run&quot;,
+    &quot;Python.if_demo.executor&quot;: &quot;Run&quot;,
+    &quot;Python.instance_methods.executor&quot;: &quot;Run&quot;,
+    &quot;Python.instance_variable.executor&quot;: &quot;Run&quot;,
+    &quot;Python.jump_stmt.executor&quot;: &quot;Run&quot;,
+    &quot;Python.keywords.demo.executor&quot;: &quot;Run&quot;,
+    &quot;Python.keywords.executor&quot;: &quot;Run&quot;,
+    &quot;Python.list_demo.executor&quot;: &quot;Run&quot;,
+    &quot;Python.literals.executor&quot;: &quot;Run&quot;,
+    &quot;Python.main.executor&quot;: &quot;Run&quot;,
+    &quot;Python.modules_demo.executor&quot;: &quot;Run&quot;,
+    &quot;Python.most repeated character.executor&quot;: &quot;Run&quot;,
+    &quot;Python.multiple_inheritance.executor&quot;: &quot;Run&quot;,
+    &quot;Python.nested_function.executor&quot;: &quot;Run&quot;,
+    &quot;Python.occurence_character.executor&quot;: &quot;Run&quot;,
+    &quot;Python.operators_ex.executor&quot;: &quot;Run&quot;,
+    &quot;Python.palindrome.executor&quot;: &quot;Run&quot;,
+    &quot;Python.polymorphism_makepayment_Demo.executor&quot;: &quot;Run&quot;,
+    &quot;Python.read_input.executor&quot;: &quot;Run&quot;,
+    &quot;Python.remove duplicate character in string.executor&quot;: &quot;Run&quot;,
+    &quot;Python.reverse_eachword.executor&quot;: &quot;Run&quot;,
+    &quot;Python.set_demo.executor&quot;: &quot;Run&quot;,
+    &quot;Python.string_demo.executor&quot;: &quot;Run&quot;,
+    &quot;Python.super_function_demo.executor&quot;: &quot;Run&quot;,
+    &quot;Python.try_except_handling.executor&quot;: &quot;Run&quot;,
+    &quot;Python.tuple-demo.executor&quot;: &quot;Run&quot;,
+    &quot;Python.typecast.executor&quot;: &quot;Run&quot;,
+    &quot;Python.userinput.executor&quot;: &quot;Run&quot;,
+    &quot;Python.variables.executor&quot;: &quot;Run&quot;,
+    &quot;Python.welcome.executor&quot;: &quot;Run&quot;,
+    &quot;Python.while_loop.executor&quot;: &quot;Run&quot;,
+    &quot;RunOnceActivity.ShowReadmeOnStart&quot;: &quot;true&quot;,
+    &quot;RunOnceActivity.TerminalTabsStorage.copyFrom.TerminalArrangementManager.252&quot;: &quot;true&quot;,
+    &quot;RunOnceActivity.git.unshallow&quot;: &quot;true&quot;,
+    &quot;git-widget-placeholder&quot;: &quot;master&quot;
   }
-}]]></component>
+}</component>
   <component name="RecentsManager">
     <key name="MoveFile.RECENT_KEYS">
       <recent name="C:\Users\Deepika\PycharmProjects\PythonProject\String programs" />
@@ -290,7 +285,15 @@
       <option name="project" value="LOCAL" />
       <updated>1785258831243</updated>
     </task>
-    <option name="localTasksCounter" value="15" />
+    <task id="LOCAL-00015" summary="Code update">
+      <option name="closed" value="true" />
+      <created>1785431774728</created>
+      <option name="number" value="00015" />
+      <option name="presentableId" value="LOCAL-00015" />
+      <option name="project" value="LOCAL" />
+      <updated>1785431774728</updated>
+    </task>
+    <option name="localTasksCounter" value="16" />
     <servers />
   </component>
   <component name="VcsManagerConfiguration">
