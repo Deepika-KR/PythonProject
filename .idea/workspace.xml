@@ -5,8 +5,12 @@
   </component>
   <component name="ChangeListManager">
     <list default="true" id="13063a63-7c26-446b-8e80-ea8ca61b06e8" name="Changes" comment="Code update">
+      <change afterPath="$PROJECT_DIR$/Lockwith_demo.py" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/Race_Condition_Multithreading.py" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/Threads_Demo.py" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/demo.py" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/threads_Locking.py" afterDir="false" />
       <change beforePath="$PROJECT_DIR$/.idea/workspace.xml" beforeDir="false" afterPath="$PROJECT_DIR$/.idea/workspace.xml" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/Python_Mysql.py" beforeDir="false" afterPath="$PROJECT_DIR$/Python_Mysql.py" afterDir="false" />
     </list>
     <option name="SHOW_DIALOG" value="false" />
     <option name="HIGHLIGHT_CONFLICTS" value="true" />
@@ -65,13 +69,17 @@
     &quot;Python.Hybrid_inheritance.executor&quot;: &quot;Run&quot;,
     &quot;Python.Inheritance.executor&quot;: &quot;Run&quot;,
     &quot;Python.Insert_Student_DB.executor&quot;: &quot;Run&quot;,
+    &quot;Python.Lockwith_demo.executor&quot;: &quot;Run&quot;,
     &quot;Python.Method_Overloading.executor&quot;: &quot;Run&quot;,
     &quot;Python.Method_Overriding.executor&quot;: &quot;Run&quot;,
     &quot;Python.Multilevel_inheritance.executor&quot;: &quot;Run&quot;,
     &quot;Python.Non-Repeated Character.executor&quot;: &quot;Run&quot;,
     &quot;Python.Polymorphism.executor&quot;: &quot;Run&quot;,
     &quot;Python.Python_Mysql.executor&quot;: &quot;Run&quot;,
+    &quot;Python.Race_Condition_Multithreading.executor&quot;: &quot;Run&quot;,
     &quot;Python.Reverse_string.executor&quot;: &quot;Run&quot;,
+    &quot;Python.Threads_Demo.executor&quot;: &quot;Run&quot;,
+    &quot;Python.Threads_Locking.executor&quot;: &quot;Run&quot;,
     &quot;Python.arg.executor&quot;: &quot;Run&quot;,
     &quot;Python.assignment1.executor&quot;: &quot;Run&quot;,
     &quot;Python.assignment2.executor&quot;: &quot;Run&quot;,
@@ -110,6 +118,7 @@
     &quot;Python.set_demo.executor&quot;: &quot;Run&quot;,
     &quot;Python.string_demo.executor&quot;: &quot;Run&quot;,
     &quot;Python.super_function_demo.executor&quot;: &quot;Run&quot;,
+    &quot;Python.threads_Locking.executor&quot;: &quot;Run&quot;,
     &quot;Python.try_except_handling.executor&quot;: &quot;Run&quot;,
     &quot;Python.tuple-demo.executor&quot;: &quot;Run&quot;,
     &quot;Python.typecast.executor&quot;: &quot;Run&quot;,
@@ -293,7 +302,15 @@
       <option name="project" value="LOCAL" />
       <updated>1785431774728</updated>
     </task>
-    <option name="localTasksCounter" value="16" />
+    <task id="LOCAL-00016" summary="Code update">
+      <option name="closed" value="true" />
+      <created>1785584971507</created>
+      <option name="number" value="00016" />
+      <option name="presentableId" value="LOCAL-00016" />
+      <option name="project" value="LOCAL" />
+      <updated>1785584971507</updated>
+    </task>
+    <option name="localTasksCounter" value="17" />
     <servers />
   </component>
   <component name="VcsManagerConfiguration">
